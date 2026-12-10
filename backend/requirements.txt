@@ -1,0 +1,10 @@
+Django==5.0.2
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.0
+django-allauth
+dj-rest-auth
+requests>=2.30
+cryptography>=41.0
+drf-spectacular
+psycopg2-binary
+python-decouple
